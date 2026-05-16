@@ -1,0 +1,32 @@
+.highlight-on-select-popup {
+  position: absolute;
+  z-index: 9999;
+  background-color: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  padding: 4px;
+  pointer-events: auto;
+}
+
+.highlight-on-select-btn {
+  display: block;
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.highlight-on-select-btn:hover {
+  background-color: var(--interactive-accent-hover);
+}
+
+.highlight-on-select-btn:active {
+  opacity: 0.85;
+}

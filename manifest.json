@@ -1,0 +1,9 @@
+{
+  "id": "highlight-on-select",
+  "name": "Highlight on Select",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "텍스트를 드래그하면 하이라이트 팝업 버튼이 표시됩니다.",
+  "author": "jaejung",
+  "isDesktopOnly": true
+}
